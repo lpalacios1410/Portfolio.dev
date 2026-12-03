@@ -64,17 +64,17 @@ const es = {
   "projects.0.description":
     "Trabajo como repartidor para una tienda online en Caracas, Venezuela. También ayudé a crear un pequeño sistema para que nuestros clientes puedan ver nuestro catálogo. Esto nos permite dejar de depender de WhatsApp y ofrecer otras opciones.",
   "projects.0.status": "Activo",
-  "projects.1.title": "AstroTurismo",
-  "projects.1.subtitle": "Landing Page",
-  "projects.1.category": "Turismo",
+  "projects.1.title": "MecaApp",
+  "projects.1.subtitle": "App web",
+  "projects.1.category": "Servicios automotrices",
   "projects.1.description":
-    "Sitio web de Turismo para la agencia ficticia AstroTurismo, especializada en llevar viajeros a los cielos más oscuros del planeta (Bortle clase 1 y 2) para observar auroras boreales, lluvias de meteoros, eclipses totales y la Vía Láctea.",
-  "projects.1.status": "Activo",
-  "projects.2.title": "MecaApp",
-  "projects.2.subtitle": "App web",
-  "projects.2.category": "Servicios automotrices",
-  "projects.2.description":
     "Aplicación diseñada para mecánicos, que ofrece diversos planes para facilitar la contratación de servicios. Permite a los clientes explorar y contratar servicios de mantenimiento y reparación vehicular de forma sencilla.",
+  "projects.1.status": "Activo",
+  "projects.2.title": "Makoto Sushi",
+  "projects.2.subtitle": "Landing Page",
+  "projects.2.category": "Gastronomía",
+  "projects.2.description":
+    "Sitio web oficial de Makoto Sushi / Letsgo Sushi, una de las mejores barras de sushi de Venezuela. Reemplaza la antigua página de Google Sites con una web moderna que incluye landing de marca, catálogo completo del menú por categorías, páginas por sede y un carrito que cierra el pedido directo por WhatsApp, sin backend ni costos.",
   "projects.2.status": "Activo",
 
   // Education
@@ -187,17 +187,17 @@ const en: Record<keyof typeof es, string> = {
   "projects.0.description":
     "I work as a delivery driver for an online store in Caracas, Venezuela. I also helped build a small system so our customers can browse our catalog. This allows us to stop relying on WhatsApp and offer other options.",
   "projects.0.status": "Active",
-  "projects.1.title": "AstroTurismo",
-  "projects.1.subtitle": "Landing Page",
-  "projects.1.category": "Tourism",
+  "projects.1.title": "MecaApp",
+  "projects.1.subtitle": "Web app",
+  "projects.1.category": "Automotive services",
   "projects.1.description":
-    "Tourism website for the fictional agency AstroTurismo, which specializes in taking travelers to the darkest skies on the planet (Bortle Class 1 and 2) to observe the Northern Lights, meteor showers, total eclipses, and the Milky Way.",
-  "projects.1.status": "Active",
-  "projects.2.title": "MecaApp",
-  "projects.2.subtitle": "Web app",
-  "projects.2.category": "Automotive services",
-  "projects.2.description":
     "Application designed for mechanics, offering various plans to facilitate service hiring. Allows clients to explore and hire vehicle maintenance and repair services in a simple way.",
+  "projects.1.status": "Active",
+  "projects.2.title": "Makoto Sushi",
+  "projects.2.subtitle": "Landing Page",
+  "projects.2.category": "Food & Dining",
+  "projects.2.description":
+    "Official website for Makoto Sushi / Letsgo Sushi, one of Venezuela's finest sushi bars. It replaces the old Google Sites page with a modern web app featuring a brand landing, a full menu catalog organized by category, per-location pages, and a cart that sends the order straight to WhatsApp — no backend, no costs.",
   "projects.2.status": "Active",
 
   // Education
